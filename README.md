@@ -1,4 +1,4 @@
-# OficinaFlow
+# Gestão assistencia
 
 Sistema web para organizar as ordens de serviço de uma assistência técnica. Esta primeira versão cobre o atendimento desde a entrada do equipamento até a conclusão do reparo.
 
